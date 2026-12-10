@@ -1,0 +1,17 @@
+CAMPUSNEST - LOCAL ENVIRONMENT SETUP (WINDOWS POWERSHELL)
+
+The original uploaded ZIP did not contain a .env file. It contained .env.example only.
+This is intentional: .env holds passwords and secrets and should not be shared in a source ZIP.
+
+To create your local .env file:
+1. Open PowerShell in this project folder.
+2. Run:
+   Copy-Item .env.example .env
+3. Open .env and replace the placeholder values with your own strong passwords/secrets.
+4. Do not upload or share .env. Keep it private on your machine.
+
+Required values are documented in .env.example. In particular, set MYSQL_PASSWORD,
+MYSQL_ROOT_PASSWORD, JWT_SECRET and BOOTSTRAP_ADMIN_PASSWORD.
+
+If an older .env exists elsewhere on your computer, do not copy it blindly. First verify
+that its database credentials and JWT secret match the intended local environment.
